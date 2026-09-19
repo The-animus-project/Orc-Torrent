@@ -368,7 +368,7 @@ Every route except `GET /health` and `GET /version` requires both the exact conf
 
 - ORC Torrent ships without search providers. Add and enable your own provider in Search Settings before using search.
 - Providers can use the open-content JSON format, standard RSS/Atom torrent feeds, or Torznab-compatible endpoints.
-- **Torznab** providers (Jackett, Prowlarr, or compatible) can be added with securely stored API keys and optional local/private endpoint consent. See [docs/SEARCH_PROVIDERS.md](docs/SEARCH_PROVIDERS.md).
+- **Torznab** providers (Jackett, Prowlarr, or compatible) can be added with securely stored API keys and optional local/private endpoint consent. See [docs/SEARCH_PLUGIN_ARCHITECTURE.md](docs/SEARCH_PLUGIN_ARCHITECTURE.md).
 - Search results are display-only until the user manually clicks **Add**; the client never auto-downloads from search.
 - The UI reminder is: *Only use torrents you have the legal right to download.*
 
